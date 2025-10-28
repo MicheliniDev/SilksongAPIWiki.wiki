@@ -1,17 +1,5 @@
 # Código e Widgets
 
-## Estrutura geral do projeto Flutter
-```
-lib/
-├── main.dart
-├── api_service.dart
-├── home_screen.dart
-├── credits_screen.dart
-└── timeline_item.dart
-```
-
----
-
 ## Widgets Gerais:
 #### 1. Scaffold
 Estrutura básica da tela. Contém o `AppBar`, corpo principal e organiza o layout da página inicial.
@@ -39,7 +27,7 @@ Cria dinamicamente os itens da lista com base nos dados carregados da API.
 
 ---
 
-## TimelineItem
+## Classe TimelineItem
 **Arquivo:** `timeline_item.dart`  
 **Classe:** `TimelineItem` (modelo de dados usado pela interface).
 
@@ -50,7 +38,7 @@ Cria dinamicamente os itens da lista com base nos dados carregados da API.
 
 ---
 
-## CreditsScreen
+## Classe CreditsScreen
 **Arquivo:** `credits_screen.dart`  
 **Classe:** `CreditsScreen extends StatelessWidget`
 
@@ -63,13 +51,13 @@ Cria dinamicamente os itens da lista com base nos dados carregados da API.
 
 ---
 
-## ApiService
+## Classe ApiService
 **Arquivo:** `api_service.dart`  
 Classe lógica, sem widgets visuais. Responsável por obter e fornecer dados à interface via `fetchTimeline()`.
 
 ---
 
-## TimelineData
+## Classe TimelineData
 **Arquivo:** `timeline_item.dart`  
 Define estrutura de dados (`title`, `date`, `category`, `source`) usada pela UI.
 
