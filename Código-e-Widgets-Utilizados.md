@@ -12,7 +12,7 @@ lib/
 
 ---
 
-## Widgets utilizados:
+## Widgets Gerais:
 #### 1. Scaffold
 Estrutura básica da tela. Contém o `AppBar`, corpo principal e organiza o layout da página inicial.
 
