@@ -1,5 +1,0 @@
-# Descrição da Aplicação
-
-O aplicativo SilksongWikiSpeedrun é um app mobile desenvolvido em Flutter para a plataforma Android, que tem como objetivo fornecer aos fãs do jogo todas as atualizações oficiais, notícias, anúncios de gameplay, lançamentos e reações da comunidade de forma organizada e dinâmica. Cada item da lista apresenta o título, a data, o tipo de evento e a categoria, e pode ser clicado para acessar uma tela de detalhes que mostra a descrição completa do evento e um link de referência para a fonte oficial, como YouTube, Twitter ou sites de notícias. O app permite que o usuário pesquise eventos por título ou filtre por categoria. 
-
-Porém o pricipal foco da wiki não está nas notícias e sim em um guia de speedrun do jogo Hollow Knight: Silksong. A wiki irá servir como um guia para os players que quiserem fazer uma speedrun no jogo, ensinando coisas como "skips" de mapa, rotas mais rápidas e estratégias de como vencer de forma rápida os bosses e inimigos necessários. Cada tópico da wiki será uma tela diferente da aplicação
