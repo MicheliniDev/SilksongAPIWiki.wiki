@@ -6,6 +6,7 @@ URL da API: https://www.hollowknightsilksong.org/tools
 
 # Código
 
+```dart
 {
   "releaseDate": "2025-09-04T14:00:00.000Z",
   "serverTime": "2025-10-28T10:31:17.674Z",
@@ -145,3 +146,4 @@ URL da API: https://www.hollowknightsilksong.org/tools
   "version": "1.0.0",
   "hash": "45d43656"
 }
+```
