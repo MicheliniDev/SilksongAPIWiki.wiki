@@ -1,4 +1,5 @@
 # Mapa de Navegação
 
-<img width="712" height="580" alt="image" src="https://github.com/user-attachments/assets/87d1d248-7353-46aa-a9fb-58ca6d607536" />
+<img width="675" height="596" alt="image" src="https://github.com/user-attachments/assets/9ee0bfb6-4a80-4258-9f4c-e33a109ec63e" />
+
 
