@@ -4,19 +4,19 @@ Um aplicativo para Android, que visa principalmente fornecer aos fãs do jogo um
 
 A será composta de três páginas principais: Home, Guia de Speedrun e Informações do jogo.
 
-## Home
+# Home
 A Home servirá como portal do aplicativo, provendo formas de navegação para o Guia de Speedrun e as Informações.
 
-## Guia de Speedrun
+# Guia de Speedrun
 Terá navegação para as páginas de Rotas e Strats, para o usuário que queira aprender mais sobre a speedrun do jogo.
 
-### Strats
-Essa página terá seções dedicadas para momentos importantes e/ou técnicas gerais de movimentação ou combate.
+## Strats
+Essa página terá seções dedicadas para momentos importantes e/ou técnicas gerais de movimentação, ou combate.
 
-### Rotas
+## Rotas
 Mostrará possíveis rotas para a speedrun do jogo, será possível filtrá-las por dificuldade geral da rota e se glitches serão necessários para completar tal rota.
 
-## Informações do Jogo
+# Informações do Jogo
 Essa página exibirá as informações obtidas pela API, mostrando uma linha do tempo completa do jogo.
 
 # Design
