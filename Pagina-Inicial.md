@@ -2,15 +2,11 @@
 
 A página inicial serve como portal do aplicativo.
 
+Ela exibe o título, os dados da API 
 - Título: **Hollow Knight: Silksong**
-- Exibe os dados da API usando uma `ListView`
+- Exibe os dados da API
 - Possui um campo de pesquisa para filtrar resultados
 - Inclui um botão no `AppBar` que leva à página de créditos
 
-### 🧠 Principais funções
+<img width="323" height="688" alt="image" src="https://github.com/user-attachments/assets/0ebffbfb-6b37-4d38-ba95-25bf57cd31a8" />
 
-- `loadData()` — Carrega os dados da API.
-- `filterItems(String query)` — Atualiza a lista conforme o texto de pesquisa.
-- `openSource(String url)` — Abre o link original do item em um navegador.
-
-A exibição dos itens é feita de forma **dinâmica e responsiva**, com atualização em tempo real via `setState()`.
