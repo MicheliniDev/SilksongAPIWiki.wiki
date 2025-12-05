@@ -1,64 +1,103 @@
-# Código e Widgets
+## Arquitetura Geral
 
-## Widgets Gerais:
-#### 1. Scaffold
-Estrutura básica da tela. Contém o `AppBar`, corpo principal e organiza o layout da página inicial.
+A estrutura do projeto é dividida em:
 
-#### 2. AppBar
-Título: `"Hollow Knight: Silksong"`.  
-Ícone de informação (`IconButton`) no canto direito → abre a página de créditos.
+-   **screens/** -- telas
+-   **models/** -- modelo de dados da API
+-   **services/** -- comunicação com a API
+-   **widgets/** -- componente do background
+-   **main.dart** -- arquivo inicial do app
 
-#### 3. Padding
-Adiciona espaçamento em torno dos widgets filhos.
 
-#### 4. Column
-Layout vertical que contém:
-- O campo de pesquisa (`TextField`)
-- A lista de itens (`Expanded` com `ListView.builder`)
+## Widgets e Códigos Atualizados
 
-#### 5. TextField
-Campo de busca para filtrar resultados dinamicamente.
+### main.dart
 
-#### 6. Expanded
-Permite que a `ListView` ocupe o espaço restante na tela.
+Ponto de entrada do app.
 
-#### 7. ListView.builder
-Cria dinamicamente os itens da lista com base nos dados carregados da API.
+### Widgets:
 
----
+-   MaterialApp
+-   MainSelectionScreen
 
-## Classe TimelineItem
-**Arquivo:** `timeline_item.dart`  
-**Classe:** `TimelineItem` (modelo de dados usado pela interface).
+------------------------------------------------------------------------
 
-### Widgets relacionados (na tela principal):
-- **Card:** cria contêiner visual para cada item da lista.
-- **ListTile:** exibe título, subtítulo e ícone.
-- **IconButton:** abre link externo com `_openSource()`.
+# Telas
 
----
+## 1. MainSelectionScreen
 
-## Classe CreditsScreen
-**Arquivo:** `credits_screen.dart`  
-**Classe:** `CreditsScreen extends StatelessWidget`
+Tela inicial do app.
 
-### Widgets principais:
-- **Scaffold:** estrutura da tela.
-- **AppBar:** título “Créditos da API”.
-- **Padding:** espaçamento do conteúdo.
-- **Column:** layout vertical dos textos.
-- **Text:** exibe informações sobre a API.
+### Widgets:
 
----
+-   Scaffold
+-   AppBar
+-   Column
+-   ElevatedButton
+-   AppBackground
 
-## Classe ApiService
-**Arquivo:** `api_service.dart`  
-Classe lógica, sem widgets visuais. Responsável por obter e fornecer dados à interface via `fetchTimeline()`.
+------------------------------------------------------------------------
 
----
+## 2. HomeScreen 
 
-## Classe TimelineData
-**Arquivo:** `timeline_item.dart`  
-Define estrutura de dados (`title`, `date`, `category`, `source`) usada pela UI.
+### Widgets:
 
----
+-   Scaffold
+-   AppBar
+-   Column
+-   TextField
+-   Expanded
+-   ListView.builder
+-   Card
+-   ListTile
+-   IconButton
+-   InkWell
+
+------------------------------------------------------------------------
+
+## 3. CreditsScreen
+
+Tela que exibe itens carregados da API.
+
+### Widgets:
+
+-   Scaffold
+-   AppBar
+-   Padding
+-   SingleChildScrollView
+-   Column
+-   Text
+
+------------------------------------------------------------------------
+
+## 4. SpeedrunGuideScreen
+
+### Widgets:
+
+-   Scaffold
+-   AppBar
+-   Padding
+-   SingleChildScrollView
+-   Column
+-   Text
+
+------------------------------------------------------------------------
+
+# Outros
+
+### AppBackground
+
+Widget de fundo reutilizado em todas as páginas do app.
+
+### TimelineItem
+
+Uma classe contendo todos os dados carregados pela API.
+
+-   title
+-   date
+-   category
+-   source
+
+### ApiService
+
+A classe que recebe e redireciona os dados da API, utilizado do método `fetchTimeline()` para executar sua lógica.
